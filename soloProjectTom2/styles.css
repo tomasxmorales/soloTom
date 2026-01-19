@@ -1,0 +1,144 @@
+/**
+Palette: https://scrimba.com/links/hometown-palette
+RED: #E63946
+LIGHT: #F1FAEE
+AQUA: #A8DADC
+LIGHT BLUE: #457B9D
+DARK BLUE: #1D3557
+
+*/
+
+
+
+
+body {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    border: 10px solid white;
+    font-family: "Google Sans", sans-serif;
+}
+
+img {
+    width: 100px;
+}
+
+h1 {
+    text-shadow: 0 0 2px black;
+    color: white;
+}
+h2 {
+    text-shadow: 0 0 1px black;
+    color: white;
+}
+
+h3, p {
+    text-shadow: 0 0 1px ;
+    color: #251f47;
+}
+
+h3:hoover {
+    color: #E63946;
+    transition: 0.3s;
+}
+
+
+#textPlace {
+    background: #A8DADC;
+    padding: 5px 15px;
+    border-radius: 8px;
+    margin: 5px 0 10px 0;
+    border: none;
+    width: fit-content;
+}
+
+#textIntro {
+    background: #457B9D;
+    padding: 5px 15px;
+    border-radius: 8px;
+    margin: 5px 0 10px 0;
+    width: fit-content;
+}
+
+#hero {
+    background-image: url("images/DTLA.jpg");
+    background-size: cover;
+    padding: 180px 0 180px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.activities-to-do {
+    margin: 0;
+    display: flex;
+    justify-content: space-around;
+    align-items: end;
+    background: #F1FAEE;
+    padding-bottom: 10px;
+    font-size: 14px;
+}
+
+.img-places {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.text-to-do {
+    color: 260F26 ;
+}
+
+.textActivities {
+    background: #F1FAEE;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: end;
+    padding: 0 0 10px 0;
+}
+
+.card {
+    width: 400px;
+    margin: 0  auto;
+    margin-top: 60px;
+    margin-bottom: 60px;
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    background: linear-gradient(#71b48d, #809ba2);
+    color: #404e7c;
+    border-bottom: 6px solid #2c3a50;
+    border-radius: 7px;
+
+}
+
+.avatar {
+    width: 150px;
+    padding: 10px 10px 25px 10px;
+}
+
+.what-to-do {
+    background: #F1FAEE;
+    color: black;
+    padding: 20px 0 30px 0;
+}
+
+
+.activities{
+    background: #F1FAEE;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.activities-to-do {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #F1FAEE;
+    padding-bottom: 10px;
+}
